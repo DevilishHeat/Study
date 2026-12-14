@@ -97,10 +97,14 @@ class InputHandler {
       ArrowDown: Direction.DOWN,
       ArrowLeft: Direction.LEFT,
       ArrowRight: Direction.RIGHT,
-      KeyW: Direction.UP,
-      KeyS: Direction.DOWN,
-      KeyA: Direction.LEFT,
-      KeyD: Direction.RIGHT,
+      w: Direction.UP,
+      W: Direction.UP,
+      s: Direction.DOWN,
+      S: Direction.DOWN,
+      a: Direction.LEFT,
+      A: Direction.LEFT,
+      d: Direction.RIGHT,
+      D: Direction.RIGHT,
     };
 
     document.addEventListener('keydown', (event) => {
@@ -248,8 +252,12 @@ window.addEventListener('DOMContentLoaded', () => {
   const game = new Game(canvas, scoreElement, gameOverElement);
   game.render();
 
+  canvas.focus();
+  canvas.addEventListener('click', () => canvas.focus());
+
   restartBtn.addEventListener('click', () => {
     game.reset();
     game.render();
+    canvas.focus();
   });
 });
