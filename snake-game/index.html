@@ -8,12 +8,26 @@
 <body>
   <div class="game-wrapper">
     <h1>Змейка</h1>
-    <div class="score">Очки: <span id="score">0</span></div>
-    <canvas id="gameCanvas" width="400" height="400" tabindex="0"></canvas>
-    <p class="hint">Управление: стрелки / WASD. Пауза: Space</p>
-    <div id="gameOver" class="game-over hidden">
-      <p>Игра окончена!</p>
-      <button id="restartBtn">Начать заново</button>
+
+    <div id="menuScreen" class="menu-screen">
+      <p>Выберите режим игры</p>
+      <button id="singleModeBtn">Один игрок</button>
+      <button id="multiModeBtn">Два игрока</button>
+      <p class="hint">
+        Один игрок: WASD или стрелки.<br>
+        Два игрока: 1-й — WASD, 2-й — стрелки.
+      </p>
+    </div>
+
+    <div id="gameScreen" class="game-screen hidden">
+      <div class="score" id="scoreboard"></div>
+      <canvas id="gameCanvas" width="400" height="400" tabindex="0"></canvas>
+      <p class="hint" id="controlsHint"></p>
+      <button id="menuBtn" class="secondary-btn">В меню</button>
+      <div id="gameOver" class="game-over hidden">
+        <p class="result-message"></p>
+        <button id="restartBtn">Начать заново</button>
+      </div>
     </div>
   </div>
 

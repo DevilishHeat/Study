@@ -14,6 +14,43 @@ body {
   position: relative;
 }
 
+.game-screen.hidden,
+.menu-screen.hidden {
+  display: none;
+}
+
+.menu-screen button,
+.secondary-btn {
+  display: block;
+  width: 220px;
+  margin: 8px auto;
+  padding: 10px 16px;
+  font-size: 1rem;
+  cursor: pointer;
+  border: none;
+  border-radius: 4px;
+  background: #89b4fa;
+  color: #11111b;
+}
+
+.menu-screen button:hover,
+.secondary-btn:hover {
+  background: #74c7ec;
+}
+
+.secondary-btn {
+  width: auto;
+  margin: 10px auto 0;
+  padding: 6px 14px;
+  font-size: 0.85rem;
+  background: #45475a;
+  color: #cdd6f4;
+}
+
+.secondary-btn:hover {
+  background: #585b70;
+}
+
 canvas {
   background: #11111b;
   border: 2px solid #585b70;
@@ -21,6 +58,9 @@ canvas {
 }
 
 .score {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
   font-size: 1.2rem;
   margin-bottom: 10px;
 }
